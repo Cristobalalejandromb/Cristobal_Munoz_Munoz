@@ -1,0 +1,58 @@
+/**
+ * Clase de modelo que representa un usuario en la aplicación móvil.
+ * Utilizada para el control de versiones en la tarea de informática.
+ */
+public class Usuario {
+
+    private String nombreUsuario;
+    private String email;
+    private String fechaRegistro;
+
+    /**
+     * Constructor para inicializar un nuevo usuario.
+     * @param nombreUsuario Nombre de usuario único.
+     * @param email Correo electrónico del usuario.
+     * @param fechaRegistro Fecha en la que se registra el usuario (formato YYYY-MM-DD).
+     */
+    public Usuario(String nombreUsuario, String email, String fechaRegistro) {
+        this.nombreUsuario = nombreUsuario;
+        this.email = email;
+        this.fechaRegistro = fechaRegistro;
+    }
+
+    // --- Métodos Getters ---
+
+    public String getNombreUsuario() {
+        return nombreUsuario;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public String getFechaRegistro() {
+        return fechaRegistro;
+    }
+
+    // --- Métodos Setters ---
+
+    public void setNombreUsuario(String nombreUsuario) {
+        this.nombreUsuario = nombreUsuario;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    // --- Otros Métodos ---
+
+    /**
+     * Muestra la información básica del usuario.
+     */
+    public void imprimirDatos() {
+        System.out.println("--- Perfil de Usuario ---");
+        System.out.println("Usuario: " + nombreUsuario);
+        System.out.println("Email: " + email);
+        System.out.println("Registrado desde: " + fechaRegistro);
+    }
+}
